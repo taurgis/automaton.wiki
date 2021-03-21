@@ -28,3 +28,6 @@ Then AutoMaton is not the plugin for you (at the moment).
 
 # Something is wrong. It does not work for me?
 Then you can contact us at [thomas.theunen@forward.eu](mailto:thomas.theunen@forward.eu), and we'll have a look at what the issue is.
+
+#Can I use the extension in staging and production?
+Yes. However, we recommend setting the automatic logout to 15 minutes when doing so.
