@@ -10,6 +10,6 @@ To get started with AutoMaton, you will need to activate the "One-Time Password 
 
 If you do not have this option available to you, you will have to ask your Organization Admin to activate this option. You can do this in the Account Manager by going to:
 
-`"Organization" > "**_Your Organization Name**_" > "MFA Verification Method Settings".`
+`"Organization" > "Your Organization Name" > "MFA Verification Method Settings".`
 
 ![Enable TOTP Authenticator Apps](https://raw.githubusercontent.com/taurgis/automaton/main/enable-totp.png)
