@@ -6,6 +6,7 @@ Hi, and thank you for choosing to use AutoMaton. A side project started by Thoma
 # How to get started
 To get started with AutoMaton, you will need to activate the "One-Time Password Generator" when adding a Two-Factor authentication option to your account.
 
+![](https://raw.githubusercontent.com/taurgis/automaton/main/add-authenticator.png) 
 ![](https://raw.githubusercontent.com/taurgis/automaton/main/otp.png)
 
 If you do not have this option available to you, you will have to ask your Organization Admin to activate this option. You can do this in the Account Manager by going to:
