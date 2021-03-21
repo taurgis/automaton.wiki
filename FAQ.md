@@ -13,9 +13,9 @@ Yes, it is. You have to enter an encryption password which is only valid for the
 
 So even if someone can access your Synchronised Storage, all they would find is an encrypted version of your data that they will not be able to access without knowing your password.
 
-**_Note_: Please choose a secure password, '1234' might not be a good idea ;-)**
+**_Note_**: Please choose a secure password, '1234' might not be a good idea ;-)
 
-**_Note_: Although we have provided the option to remain logged in in the extension until the browser closes, this is not the most secure option!**
+**_Note_**: Although we have provided the option to remain logged in in the extension until the browser closes, this is not the most secure option!
 
 # Does AutoMaton work with Salesforce Authenticator right now?
 No, it does not. Currently, only TOTP authentication is supported. We act like other applications such as Google Authenticator or 1password.
