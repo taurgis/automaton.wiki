@@ -6,10 +6,10 @@ Clients who do not want to install Salesforce Authenticator on their personal de
 With this option, you can still securely log into Account Manager on your work device.
 
 # How do I set up AutoMaton?
-To answer your question, we have made a youtube demo video here: https://www.youtube.com/watch?v=0YHEbvexx8U
+To answer your question, we have made a youtube demo video here: https://www.youtube.com/watch?v=0YHEbvexx8U.
 
 # Is AutoMaton secure?
-Yes, it is. You have to enter an encryption password which is only valid for the amount of time you configure. This password encrypts your Account Manager account data in the Chrome Synchronised Storage.
+Yes, it is. You have to enter an encryption password which is only valid for the amount of time you configure. This password encrypts your Account Manager account data in the Chrome Synchronised Storage. We store the data using AES encryption.
 
 So even if someone can access your Synchronised Storage, all they would find is an encrypted version of your data that they will not be able to access without knowing your password.
 
@@ -19,7 +19,7 @@ So even if someone can access your Synchronised Storage, all they would find is 
 
 # Does AutoMaton work with Salesforce Authenticator right now?
 No, it does not. Currently, only TOTP authentication is supported. We act like other applications such as Google Authenticator or 1password.
-For Automaton to work only make use of the "One-Time Password Generator" option.
+For Automaton to work only, make use of the "One-Time Password Generator" option.
 
 ![One-Time Password](https://raw.githubusercontent.com/taurgis/automaton/main/otp.png)
 
