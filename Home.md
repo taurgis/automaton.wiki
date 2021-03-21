@@ -4,6 +4,8 @@
 Hi, and thank you for choosing to use AutoMaton. A side project started by Thomas Theunen & Josep Mari Costa after trying to figure out a way to get logged in quickly, keeping security in mind.
 
 # How to get started
+## Step I: Make sure you can use "One-Time Password Generators."
+
 To get started with AutoMaton, you will need to activate the "One-Time Password Generator" when adding a Two-Factor authentication option to your account.
 
 ![](https://raw.githubusercontent.com/taurgis/automaton/main/add-authenticator.png) 
@@ -14,3 +16,35 @@ If you do not have this option available to you, you will have to ask your Organ
 `"Organization" > "Your Organization Name" > "MFA Verification Method Settings".`
 
 ![Enable TOTP Authenticator Apps](https://raw.githubusercontent.com/taurgis/automaton/main/enable-totp.png)
+
+## Step II: Add the One-Time Password Generator Option to your personal Account Manager Account
+Now that the option to use One-Time Password Generators has been added to your Organization, you can now add AutoMaton to be a TOTP application to log in to your account.
+
+### Start to add a One-Time Password Generator (AutoMaton)
+Log in to your Account Manager account at https://account.demandware.com/ and click on the "Add" button next to the "Multi-Factor Verification" title on the main page.
+
+Select "One-Time Password Generator" here.
+
+![](https://raw.githubusercontent.com/taurgis/automaton/main/otp.png)
+
+### Set up AutoMaton
+
+Now it is time to fire up AutoMaton, click the icon in your browser, and select your private encryption password (AutoMaton will use this to store your Account Manager data securely in the Chrome Synchronised Storage. Once that is done, select an automatic log-out time (shorter is better for security) and click "Unlock."
+
+On the next screen, fill in your Account Manager login and password. After that is done, we need to set up our TOTP Secret (Time-based one-time password).
+
+On the Account Manager page (after you clicked the "One-Time Password Authenticator," you should see a QR-Code. Unfortunately, our plugin can not read QR codes as of yet. You have to click the link "I am unable to scan the QR-Code" at the bottom of the page.
+
+Now you should get a page that looks a little bit like this:
+
+![](https://github.com/taurgis/automaton/blob/main/secret-key.png?raw=true)
+
+Copy past the "Key" field into the TOTP Secret field in AutoMaton. 
+
+### Verify the application
+Now that the secret key is pasted into AutoMaton, it can now generate Time-Based One-Time passwords. We need to take the final step to make sure that AutoMaton is generating the correct One-Time passwords. Click the "Copy one-time password to clipboard" link below the "TOTP Secret" field, and paste that into the "Verification Code" field in Account Manager.
+
+Give the authenticator app a name of your choosing (or leave the default name as it is) and submit the form.
+
+### DONE!
+Everything should be set up, ready to go now! No luck yet? Look at the following YouTube movie to see the previous steps in action: [https://www.youtube.com/watch?v=0YHEbvexx8U](https://www.youtube.com/watch?v=0YHEbvexx8U)
