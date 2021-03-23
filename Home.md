@@ -4,6 +4,12 @@
 Hi, and thank you for choosing to use AutoMaton. A side project started by Thomas Theunen & Josep Mari Costa after trying to figure out a way to get logged in quickly, keeping security in mind.
 
 # How to get started
+
+## IMPORTANT NOTICE
+Ensure that you have a backup One-Time Password Authenticator app like Google Authenticator set up somewhere to make sure you have access to Account Manager anywhere you need it.
+
+AutoMaton will only work in the browser that you have installed the extension in. If you accidentally remove AutoMaton from your browser, you will need to contact your Account Manager to remove the 2FA option from your account to get access to your account again.
+
 ## Step I: Make sure you can use "One-Time Password Generators."
 
 To get started with AutoMaton, you will need to activate the "One-Time Password Generator" when adding a Two-Factor authentication option to your account.
