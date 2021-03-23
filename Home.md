@@ -39,7 +39,9 @@ Now it is time to fire up AutoMaton, click the icon in your browser, and select 
 
 On the next screen, fill in your Account Manager login and password. After that is done, we need to set up our TOTP Secret (Time-based one-time password).
 
-On the Account Manager page (after you clicked the "One-Time Password Authenticator," you should see a QR-Code. Unfortunately, our plugin can not read QR codes as of yet. You have to click the link "I am unable to scan the QR-Code" at the bottom of the page.
+On the Account Manager page (after you clicked the "One-Time Password Authenticator," you should see a QR-Code. Unfortunately, our plugin can not read QR codes as of yet. You have to click the link "I Can't Scan the QR Code" at the bottom of the page.
+
+![](https://github.com/taurgis/automaton/blob/main/cant-scan.png?raw=true)
 
 Now you should get a page that looks a little bit like this:
 
