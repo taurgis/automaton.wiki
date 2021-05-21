@@ -4,6 +4,8 @@
 Hi, and thank you for choosing to use AutoMaton. A side project started by Thomas Theunen & Josep Mari Costa after trying to figure out a way to get logged in quickly, keeping security in mind.
 
 # How to get started
+[https://www.youtube.com/watch?v=0YHEbvexx8U](https://www.youtube.com/watch?v=0YHEbvexx8U)
+
 
 ## IMPORTANT NOTICE
 Ensure that you have a backup One-Time Password Authenticator app like Google Authenticator set up somewhere to make sure you have access to Account Manager anywhere you need it.
@@ -55,4 +57,4 @@ Now that the secret key is pasted into AutoMaton, it can now generate Time-Based
 Give the authenticator app a name of your choosing (or leave the default name as it is) and submit the form.
 
 ### DONE!
-Everything should be set up, ready to go now! No luck yet? Look at the following YouTube movie to see the previous steps in action: [https://www.youtube.com/watch?v=0YHEbvexx8U](https://www.youtube.com/watch?v=0YHEbvexx8U)
+Everything should be set up, ready to go now!
