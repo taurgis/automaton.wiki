@@ -4,8 +4,9 @@
 Hi, and thank you for choosing to use AutoMaton. A side project started by Thomas Theunen & Josep Mari Costa after trying to figure out a way to get logged in quickly, keeping security in mind.
 
 # How to get started
-[https://www.youtube.com/watch?v=0YHEbvexx8U](https://www.youtube.com/watch?v=0YHEbvexx8U)
 
+## Youtube Instructional Video
+[![](https://raw.githubusercontent.com/taurgis/automaton/main/yt.jpeg)](https://www.youtube.com/watch?v=0YHEbvexx8U)
 
 ## IMPORTANT NOTICE
 Ensure that you have a backup One-Time Password Authenticator app like Google Authenticator set up somewhere to make sure you have access to Account Manager anywhere you need it.
