@@ -6,7 +6,7 @@ Hi, and thank you for choosing to use AutoMaton. A side project started by Thoma
 # How to get started
 
 ## Youtube Instructional Video
-[![](https://raw.githubusercontent.com/taurgis/automaton/main/yt.jpeg)](https://www.youtube.com/watch?v=0YHEbvexx8U)
+[![](https://raw.githubusercontent.com/taurgis/automaton/main/yt.jpeg)](https://www.youtube.com/watch?v=7FG7BQNzDqQ)
 
 ## IMPORTANT NOTICE
 Ensure that you have a backup One-Time Password Authenticator app like Google Authenticator set up somewhere to make sure you have access to Account Manager anywhere you need it.
