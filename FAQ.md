@@ -19,7 +19,7 @@ So even if someone can access your Synchronised Storage, all they would find is 
 
 # Does AutoMaton work with Salesforce Authenticator right now?
 No, it does not. Currently, only TOTP authentication is supported. Therefore, we act like other applications such as Google Authenticator or 1password.
-For Automaton to work only, make use of the "One-Time Password Generator" option.
+For Automaton to work, do not configure the Salesforce Authenticator option (for now).
 
 Since we are unable to change the order of the Multi-Factor Authentication options, only make use of TOTP solutions for AutoMaton to work.
 
