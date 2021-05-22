@@ -4,6 +4,8 @@
 Hi, and thank you for choosing to use AutoMaton!
 Thomas Theunen & Josep Mari Costa started a side project after figuring out how to get logged in quickly using Account Manager with Multi-Factor authentication, keeping security in mind.
 
+It is available on the Chrome Web Store [https://chrome.google.com/webstore/detail/automaton-account-manager/clbadmmkinhmiblhkkiiabbbcpljohob](here).
+
 # How to get started
 
 ## Youtube Instructional Video
