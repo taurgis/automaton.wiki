@@ -1,12 +1,12 @@
 # What is AutoMaton?
 
-AutoMaton is a side project developed by Thomas Theunen & Josep Mari Costa to make life a little bit easier for people having to log into Account Manager a few times per hour.
+AutoMaton is a side project developed by Thomas Theunen & Josep Mari Costa to make life a little easier for people to log into Account Manager a few times per hour.
 
 Clients who do not want to install Salesforce Authenticator on their personal devices can benefit from this solution.
 With this option, you can still securely log into Account Manager on your work device.
 
 # How do I set up AutoMaton?
-To answer your question, we have made a youtube demo video here: https://www.youtube.com/watch?v=0YHEbvexx8U.
+To answer your question, we have made a youtube demo video here: https://www.youtube.com/watch?v=7FG7BQNzDqQ.
 
 # Is AutoMaton secure?
 Yes, it is. You have to enter an encryption password which is only valid for the amount of time you configure. This password encrypts your Account Manager account data in the Chrome Synchronised Storage. We store the data using AES encryption.
@@ -18,7 +18,7 @@ So even if someone can access your Synchronised Storage, all they would find is 
 **_Note_**: Although we have provided the option to remain logged in in the extension until the browser closes, this is not the most secure option!
 
 # Does AutoMaton work with Salesforce Authenticator right now?
-No, it does not. Currently, only TOTP authentication is supported. We act like other applications such as Google Authenticator or 1password.
+No, it does not. Currently, only TOTP authentication is supported. Therefore, we act like other applications such as Google Authenticator or 1password.
 For Automaton to work only, make use of the "One-Time Password Generator" option.
 
 ![One-Time Password](https://raw.githubusercontent.com/taurgis/automaton/main/otp.png)
