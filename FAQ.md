@@ -21,6 +21,8 @@ So even if someone can access your Synchronised Storage, all they would find is 
 No, it does not. Currently, only TOTP authentication is supported. Therefore, we act like other applications such as Google Authenticator or 1password.
 For Automaton to work only, make use of the "One-Time Password Generator" option.
 
+Since we are unable to change the order of the Multi-Factor Authentication options, only make use of TOTP solutions for AutoMaton to work.
+
 ![One-Time Password](https://raw.githubusercontent.com/taurgis/automaton/main/otp.png)
 
 # But what if I still want to make use of the Salesforce Authenticator app?
