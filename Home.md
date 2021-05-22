@@ -1,7 +1,8 @@
 ![Screenshot 1](https://raw.githubusercontent.com/taurgis/automaton/main/screenshot-1.png) ![Screenshot 2](https://raw.githubusercontent.com/taurgis/automaton/main/screenshot-2.png)
 
 # AutoMaton
-Hi, and thank you for choosing to use AutoMaton. A side project started by Thomas Theunen & Josep Mari Costa after trying to figure out a way to get logged in quickly, keeping security in mind.
+Hi, and thank you for choosing to use AutoMaton!
+Thomas Theunen & Josep Mari Costa started a side project after figuring out how to get logged in quickly using Account Manager with Multi-Factor authentication, keeping security in mind.
 
 # How to get started
 
@@ -9,7 +10,7 @@ Hi, and thank you for choosing to use AutoMaton. A side project started by Thoma
 [![](https://raw.githubusercontent.com/taurgis/automaton/main/yt.jpeg)](https://www.youtube.com/watch?v=7FG7BQNzDqQ)
 
 ## IMPORTANT NOTICE
-Ensure that you have a backup One-Time Password Authenticator app like Google Authenticator set up somewhere to make sure you have access to Account Manager anywhere you need it.
+Ensure that you have a backup One-Time Password Authenticator app like Google Authenticator set up somewhere to ensure you have access to Account Manager anywhere you need it.
 
 AutoMaton will only work in the browser that you have installed the extension in. If you accidentally remove AutoMaton from your browser, you will need to contact your Account Manager to remove the 2FA option from your account to get access to your account again.
 
@@ -26,6 +27,8 @@ If you do not have this option available to you, you will have to ask your Organ
 
 ![Enable TOTP Authenticator Apps](https://raw.githubusercontent.com/taurgis/automaton/main/enable-totp.png)
 
+You can also find more information [on the documentation site](https://documentation.b2c.commercecloud.salesforce.com/DOC1/topic/com.demandware.dochelp/content/b2c_commerce/topics/account_manager/b2c_account_manager_edit_organization.html?resultof=%22%54%4f%54%50%22%20%22%74%6f%74%70%22%20), more specifically step 7.
+
 ## Step II: Add the One-Time Password Generator Option to your personal Account Manager Account
 Now that the option to use One-Time Password Generators has been added to your Organization, you can now add AutoMaton to be a TOTP application to log in to your account.
 
@@ -36,13 +39,15 @@ Select "One-Time Password Generator" here.
 
 ![](https://raw.githubusercontent.com/taurgis/automaton/main/otp.png)
 
+These steps are also on the [documentation site](https://documentation.b2c.commercecloud.salesforce.com/DOC1/topic/com.demandware.dochelp/content/b2c_commerce/topics/account_manager/b2c_account_manager_verify_identity_with_totp_auth_app.html).
+
 ### Set up AutoMaton
 
 Now it is time to fire up AutoMaton, click the icon in your browser, and select your private encryption password (AutoMaton will use this to store your Account Manager data securely in the Chrome Synchronised Storage. Once that is done, select an automatic log-out time (shorter is better for security) and click "Unlock."
 
 On the next screen, fill in your Account Manager login and password. After that is done, we need to set up our TOTP Secret (Time-based one-time password).
 
-On the Account Manager page (after you clicked the "One-Time Password Authenticator," you should see a QR-Code. Unfortunately, our plugin can not read QR codes as of yet. You have to click the link "I Can't Scan the QR Code" at the bottom of the page.
+On the Account Manager page (after you clicked the "One-Time Password Authenticator," you should see a QR-Code. Unfortunately, our plugin can not read QR codes as of yet. So you have to click the link "I Can't Scan the QR Code" at the bottom of the page.
 
 ![](https://github.com/taurgis/automaton/blob/main/cant-scan.png?raw=true)
 
