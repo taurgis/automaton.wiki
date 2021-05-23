@@ -18,12 +18,9 @@ So even if someone can access your Synchronised Storage, all they would find is 
 **_Note_**: Although we have provided the option to remain logged in in the extension until the browser closes, this is not the most secure option!
 
 # Does AutoMaton work with Salesforce Authenticator right now?
-Yes, since version 1.1.0. The extension will automatically do the "clicks" required to switch to the TOTP option!
+Yes, since version 1.1.0!
 
-The only downside to this is that you will still receive the notification on your mobile device every time but will not need to accept it.
-
-# But what if I still want to make use of the Salesforce Authenticator app?
-Then AutoMaton is not the plugin for you (at the moment).
+The extension will automatically do the "clicks" required to switch to the TOTP option! The only downside to this is that you will still receive the notification on your mobile device every time but will not need to accept it.
 
 # Something is wrong. It does not work for me?
 Then you can contact us at [thomas.theunen@forward.eu](mailto:thomas.theunen@forward.eu), and we'll have a look at what the issue is.
