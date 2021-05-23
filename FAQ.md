@@ -1,6 +1,6 @@
 # What is AutoMaton?
 
-AutoMaton is a side project developed by Thomas Theunen & Josep Mari Costa to make life a little easier for people to log into Account Manager a few times per hour.
+AutoMaton is a side project developed by Thomas Theunen & Josep Mari Costa to make life easier for people to log into Account Manager a few times per hour.
 
 Clients who do not want to install Salesforce Authenticator on their personal devices can benefit from this solution.
 With this option, you can still securely log into Account Manager on your work device.
@@ -20,7 +20,7 @@ So even if someone can access your Synchronised Storage, all they would find is 
 # Does AutoMaton work with Salesforce Authenticator right now?
 Yes, since version 1.1.0. The extension will automatically do the "clicks" required to switch to the TOTP option!
 
-![One-Time Password](https://raw.githubusercontent.com/taurgis/automaton/main/otp.png)
+The only downside to this is that you will still receive the notification on your mobile device every time but will not need to accept it.
 
 # But what if I still want to make use of the Salesforce Authenticator app?
 Then AutoMaton is not the plugin for you (at the moment).
