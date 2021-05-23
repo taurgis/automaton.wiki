@@ -18,10 +18,7 @@ So even if someone can access your Synchronised Storage, all they would find is 
 **_Note_**: Although we have provided the option to remain logged in in the extension until the browser closes, this is not the most secure option!
 
 # Does AutoMaton work with Salesforce Authenticator right now?
-No, it does not. Currently, only TOTP authentication is supported. Therefore, we act like other applications such as Google Authenticator or 1password.
-For Automaton to work, do not configure the Salesforce Authenticator option (for now).
-
-Since we are unable to change the order of the Multi-Factor Authentication options, only make use of TOTP solutions for AutoMaton to work.
+Yes, since version 1.1.0. The extension will automatically do the "clicks" required to switch to the TOTP option!
 
 ![One-Time Password](https://raw.githubusercontent.com/taurgis/automaton/main/otp.png)
 
